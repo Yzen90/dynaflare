@@ -10,15 +10,15 @@ keywords = ["ddns", "cloudflare"]
 categories = ["command-line-utilities"]
 
 [dependencies]
-anyhow = "1.0.94"
+anyhow = "1.0.102"
 duration-human = "0.1.10"
-fern = { version = "0.7.0", features = ["colored"] }
+fern = { version = "0.7.1", features = ["colored"] }
 figment = { version = "0.10.19", features = ["toml"] }
-log = { version = "0.4.22", features = ["serde"] }
-serde = { version = "1.0.215", features = ["derive"] }
-ureq = { version = "2.12.1", features = [
-  "tls",
-  "native-certs",
+log = { version = "0.4.29", features = ["serde"] }
+serde = { version = "1.0.228", features = ["derive"] }
+ureq = { version = "3.3.0", features = [
+  "native-tls",
+  "platform-verifier",
   "json",
   "charset",
 ], default-features = false }
